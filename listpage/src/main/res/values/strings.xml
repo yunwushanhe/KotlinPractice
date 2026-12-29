@@ -1,5 +1,8 @@
 <resources>
     <string name="app_name">ListPage</string>
+    <string name="open_nested_demo">查看嵌套 RecyclerView 示例</string>
+    <string name="nested_page_title">发现 · 分类楼层（嵌套示例）</string>
+    <string name="nested_see_all">查看全部 &gt;</string>
     <string name="action_settings">Settings</string>
     <!-- Strings used for fragments for navigation -->
     <string name="first_fragment_label">First Fragment</string>

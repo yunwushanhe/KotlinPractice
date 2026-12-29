@@ -1,13 +1,15 @@
 package com.practice.listpage
 
+import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
 import android.widget.Toast
 import androidx.annotation.UiThread
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.DividerItemDecoration
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import kotlinx.coroutines.delay
+import com.practice.listpage.nested.NestedRecyclerViewActivity
 
 class MainActivity : AppCompatActivity() {
 
@@ -17,6 +19,10 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
+
+        findViewById<Button>(R.id.btnOpenNested).setOnClickListener {
+            startActivity(Intent(this, NestedRecyclerViewActivity::class.java))
+        }
 
         recyclerView = findViewById(R.id.recyclerView)
 
