@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="220dp"
+    android:viewportWidth="360"
+    android:viewportHeight="220">
+
+    <!-- 深色渐变卡片背景（Figma 基准 360 x 220） -->
+    <path android:pathData="M0,0 L360,0 L360,220 L0,220 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="360"
+                android:endY="220"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#1A237E"
+                    android:offset="0.0" />
+                <item
+                    android:color="#283593"
+                    android:offset="0.55" />
+                <item
+                    android:color="#00838F"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 右上角装饰圆环 -->
+    <path
+        android:fillColor="#1FFFFFFF"
+        android:pathData="M310,40 m-64,0 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0" />
+    <path
+        android:fillColor="#18FFFFFF"
+        android:pathData="M320,175 m-44,0 a44,44 0 1,0 88,0 a44,44 0 1,0 -88,0" />
+
+    <!-- 左侧强调竖条 -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M24,62 L28,62 L28,128 L24,128 Z" />
+
+    <!-- 底部信息栏分割线 -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M24,158 L336,158 L336,159 L24,159 Z" />
+
+    <!-- 右下角二维码占位装饰框 -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M286,168 L336,168 L336,204 L286,204 Z" />
+</vector>

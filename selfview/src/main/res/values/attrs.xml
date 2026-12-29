@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="FigmaOverlayImageView">
+        <attr name="figmaSrc" format="reference" />
+        <attr name="figmaDesignWidth" format="float" />
+        <attr name="figmaDesignHeight" format="float" />
+        <attr name="figmaScaleType" format="enum">
+            <enum name="fitCenter" value="0" />
+            <enum name="centerCrop" value="1" />
+            <enum name="fitXY" value="2" />
+        </attr>
+        <attr name="figmaDebugBounds" format="boolean" />
+        <!-- 便捷单文本属性：适合只有一处贴字的简单场景 -->
+        <attr name="figmaText" format="string" />
+        <attr name="figmaTextX" format="float" />
+        <attr name="figmaTextY" format="float" />
+        <attr name="figmaTextWidth" format="float" />
+        <attr name="figmaTextHeight" format="float" />
+        <attr name="figmaTextSize" format="float" />
+        <attr name="figmaTextColor" format="color" />
+    </declare-styleable>
+</resources>

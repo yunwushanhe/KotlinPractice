@@ -34,3 +34,4 @@ dependencyResolutionManagement {
 rootProject.name = "KotlinPractice"
 include(":app")
 include(":listpage")
+include(":selfview")
