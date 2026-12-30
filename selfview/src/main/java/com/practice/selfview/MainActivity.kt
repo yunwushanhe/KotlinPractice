@@ -41,6 +41,8 @@ import com.practice.selfview.ui.theme.KotlinPracticeTheme
 import com.practice.selfview.widget.FigmaOverlayImageView
 import com.practice.selfview.widget.FigmaScaleType
 import com.practice.selfview.widget.FigmaTextSpec
+import com.practice.selfview.widget.ImageText
+import com.practice.selfview.widget.SimpleTextImageView
 import com.practice.selfview.widget.TextHorizontalAlign
 import com.practice.selfview.widget.TextVerticalAlign
 
@@ -82,6 +84,30 @@ private fun FigmaOverlayDemoScreen() {
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
+            Text("精简版 SimpleTextImageView")
+            AndroidView(
+                modifier = Modifier.fillMaxWidth(),
+                factory = { ctx ->
+                    SimpleTextImageView(ctx).apply {
+                        setImage(R.drawable.bg_poster_template, 360f, 220f)
+                        texts = listOf(
+                            // 不传宽高：(38, 62) 是文字左上角
+                            ImageText("坐标是文字左上角", x = 38f, y = 62f, fontSize = 22f),
+                            // 传宽高：(286, 168) 是右下角方框的左上角，文字在框内居中
+                            ImageText(
+                                text = "居中",
+                                x = 286f,
+                                y = 168f,
+                                fontSize = 12f,
+                                width = 50f,
+                                height = 36f
+                            )
+                        )
+                    }
+                }
+            )
+
+            Text("完整版 FigmaOverlayImageView")
             Text(
                 text = "设计稿基准：360 × 220（直接填入 Figma 左上角 X/Y、宽高与字号，自动适配屏幕）",
                 style = MaterialTheme.typography.bodySmall,
